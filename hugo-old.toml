@@ -1,0 +1,7 @@
+baseURL = 'https://junxiaowang211020.github.io/'
+locale = 'en-us'
+title = 'Junxiao Wang'
+
+[module]
+  [[module.imports]]
+    path = "github.com/HugoBlox/hugo-blox-builder/modules/blox-bootstrap/v5"

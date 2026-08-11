@@ -1,0 +1,34 @@
+baseURL = "https://junxiaowang211020.github.io/"
+languageCode = "en-us"
+title = "Junxiao Wang"
+theme = "PaperMod"
+
+[params]
+  author = "Junxiao Wang"
+  description = "Mathematician working on homological mirror symmetry, Fukaya categories and Landau-Ginzburg models."
+
+  ShowReadingTime = false
+  ShowShareButtons = false
+  ShowPostNavLinks = false
+
+[menu]
+
+[[menu.main]]
+  name = "Research"
+  url = "/research/"
+  weight = 1
+
+[[menu.main]]
+  name = "Publications"
+  url = "/publications/"
+  weight = 2
+
+[[menu.main]]
+  name = "CV"
+  url = "/cv/"
+  weight = 3
+
+[[menu.main]]
+  name = "Contact"
+  url = "/contact/"
+  weight = 4
